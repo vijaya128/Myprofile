@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vijaya Alukapelly — Faculty Profile | GCET</title>
+  <link rel="icon" type="image/png" href="assets/image2.png" />
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-alt: #f8f9fd;
+      --text: #182033;
+      --text-muted: #525f7a;
+      --primary: #1b1464;
+      --primary-light: #2d248a;
+      --primary-soft: rgba(27, 20, 100, 0.08);
+      --accent: #c5891b;
+      --accent-soft: rgba(197, 137, 27, 0.12);
+      --success: #157347;
+      --success-soft: rgba(21, 115, 71, 0.11);
+      --border: #e1e6f0;
+      --shadow-sm: 0 2px 8px rgba(20, 26, 60, 0.05);
+      --shadow-md: 0 10px 28px rgba(20, 26, 60, 0.08);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      --font-serif: Georgia, "Times New Roman", serif;
+    }
+
+    body.dark {
+      --bg: #0e1320;
+      --surface: #161d2f;
+      --surface-alt: #1d263d;
+      --text: #eef2ff;
+      --text-muted: #9aa7c2;
+      --primary: #828cff;
+      --primary-light: #a2aaff;
+      --primary-soft: rgba(130, 140, 255, 0.14);
+      --accent: #e5aa3b;
+      --accent-soft: rgba(229, 170, 59, 0.16);
+      --success: #34d399;
+      --success-soft: rgba(52, 211, 153, 0.14);
+      --border: #28334e;
+      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Institutional Header */
+    .institution-bar {
+      background: #1b1464;
+      color: #ffffff;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .institution-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .institution-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .institution-logo {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #ffffff;
+      padding: 3px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .institution-text h2 {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      line-height: 1.25;
+    }
+
+    .institution-text p {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.85);
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      font-family: inherit;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .btn-ghost-light {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-ghost-light:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    body.dark .btn-primary {
+      color: #0e1320;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .btn-sm {
+      padding: 5px 10px;
+      font-size: 0.78rem;
+    }
+
+    /* Sticky Navigation */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .nav-inner::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-link {
+      padding: 12px 14px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      border-bottom: 2px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .nav-link.active {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 168px 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+    }
+
+    .avatar-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .avatar-box {
+      width: 152px;
+      height: 176px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, #1b1464, #33299a);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 2.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      border: 3px solid var(--border);
+      overflow: hidden;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .avatar-sub {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-top: 4px;
+    }
+
+    .photo-controls {
+      display: flex;
+      gap: 6px;
+    }
+
+    .hero-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .pill-accent {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .pill-success {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .hero-name {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .hero-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-top: 4px;
+    }
+
+    .hero-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px 18px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .meta-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .meta-value {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .research-links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .profile-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text);
+      transition: all 0.16s ease;
+    }
+
+    .profile-chip:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-soft);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    /* Stats Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .stat-value {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.15;
+    }
+
+    .stat-label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 4px;
+    }
+
+    .stat-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Section Cards */
+    .section-block {
+      margin-bottom: 28px;
+      scroll-margin-top: 64px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      padding: 24px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-count {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    /* Filter Toolbar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input {
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-family: inherit;
+      min-width: 210px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+    }
+
+    .filter-tabs {
+      display: inline-flex;
+      gap: 4px;
+      background: var(--surface-alt);
+      padding: 3px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+    }
+
+    .filter-tab {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .filter-tab.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    body.dark .filter-tab.active {
+      color: #0e1320;
+    }
+
+    /* Two-column layout */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    /* Publication Items */
+    .pub-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .pub-item {
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      transition: border-color 0.16s ease;
+    }
+
+    .pub-item:hover {
+      border-color: var(--primary);
+    }
+
+    .pub-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .pub-badges {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .pub-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.45;
+      margin-bottom: 10px;
+    }
+
+    .pub-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+    }
+
+    /* Patent Box */
+    .patent-card {
+      padding: 18px;
+      border-radius: var(--radius-sm);
+      border-left: 4px solid var(--accent);
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .patent-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin: 6px 0 10px;
+    }
+
+    .patent-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.89rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--text-muted);
+      background: var(--surface-alt);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Subject Chips */
+    .chip-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .subject-chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    /* Timeline / Education */
+    .timeline {
+      position: relative;
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 6px;
+      bottom: 6px;
+      width: 2px;
+      background: var(--border);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -20px;
+      top: 18px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2px solid var(--surface);
+    }
+
+    .timeline-year {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .timeline-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .timeline-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Empty state */
+    .empty-state {
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 14, 28, 0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      max-width: 620px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .citation-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.8rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin-bottom: 12px;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #182033;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 120;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px 20px;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    /* Responsive */
+    @media (max-width: 720px) {
+      .hero-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 22px 18px;
+      }
+
+      .hero-badge-row,
+      .research-links-row,
+      .meta-value {
+        justify-content: center;
+      }
+
+      .hero-name {
+        font-size: 1.6rem;
+      }
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+
+      .sticky-nav,
+      .header-actions,
+      .toolbar,
+      .photo-controls,
+      .pub-actions button,
+      .btn-copy-inline {
+        display: none !important;
+      }
+
+      .card, .hero-card, .stat-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="institution-bar">
+    <div class="institution-inner">
+      <div class="institution-brand">
+        <img src="assets/image1.png" alt="Geethanjali College of Engineering and Technology Logo" class="institution-logo" />
+        <div class="institution-text" id="institution-info"></div>
+      </div>
+      <div class="header-actions">
+        <label class="btn btn-ghost-light" for="docx-upload" title="Load a Faculty Profile .docx file to update this page">Update from .docx</label>
+        <input type="file" id="docx-upload" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden />
+        <button type="button" class="btn btn-ghost-light" id="docx-reset" style="display:none;" title="Revert to default profile data">Reset</button>
+        <button type="button" class="btn btn-ghost-light" id="theme-toggle" aria-label="Toggle color theme">Dark Mode</button>
+        <button type="button" class="btn btn-ghost-light" id="print-btn">Print / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Profile sections">
+    <div class="nav-inner" id="nav-links">
+      <a href="#overview" class="nav-link active">Overview</a>
+      <a href="#publications" class="nav-link">Publications</a>
+      <a href="#patents" class="nav-link">Patents &amp; Guidance</a>
+      <a href="#teaching" class="nav-link">Teaching</a>
+      <a href="#fdps" class="nav-link">FDPs &amp; Training</a>
+      <a href="#qualifications" class="nav-link">Education &amp; Skills</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section id="overview" class="section-block">
+      <div class="hero-card">
+        <div class="avatar-wrap">
+          <div class="avatar-box" id="avatar-box">
+            <span>VA</span>
+            <span class="avatar-sub">GCET · CSE</span>
+          </div>
+          <div class="photo-controls">
+            <label class="btn btn-outline btn-sm" for="photo-upload" title="Upload faculty passport photo">Add Photo</label>
+            <input type="file" id="photo-upload" accept="image/*" hidden />
+            <button type="button" class="btn btn-outline btn-sm" id="photo-reset" style="display:none;">Reset</button>
+          </div>
+        </div>
+        <div id="hero-details"></div>
+      </div>
+
+      <!-- Summary Stats -->
+      <div class="stats-grid" id="stats-grid"></div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section-block">
+      <div class="card">
+        <div class="section-header">
+          <h2 class="section-title">
+            Research Publications
+            <span class="section-count" id="pub-count">0</span>
+          </h2>
+          <div class="toolbar">
+            <input type="search" id="pub-search" class="search-input" placeholder="Search title or DOI..." aria-label="Search publications" />
+            <div class="filter-tabs" id="pub-year-tabs" role="group" aria-label="Filter publications by year"></div>
+          </div>
+        </div>
+        <div class="pub-list" id="pub-list"></div>
+      </div>
+    </section>
+
+    <!-- Patents & Research Guidance -->
+    <section id="patents" class="section-block">
+      <div class="grid-2">
+        <div class="card">
+          <div class="section-header">
+            <h2 class="section-title">
+              Patents
+              <span class="section-count" id="patent-count">0</span>
+            </h2>
+          </div>
+          <div id="patent-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-header">
+            <h2 class="section-title">Experience &amp; Guidance</h2>
+          </div>
+          <div id="guidance-experience"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaching & Courses -->
+    <section id="teaching" class="section-block">
+      <div class="card">
+        <div class="section-header">
+          <h2 class="section-title">
+            Subjects Taught &amp; Course History
+            <span class="section-count" id="course-count">0</span>
+          </h2>
+          <div class="toolbar">
+            <div class="filter-tabs" id="course-prog-tabs" role="group" aria-label="Filter courses by programme"></div>
+          </div>
+        </div>
+        <div class="chip-cloud" id="subject-chips"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Subject</th>
+                <th>Programme / Semester</th>
+                <th>Academic Year(s)</th>
+              </tr>
+            </thead>
+            <tbody id="course-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FDPs, Workshops & Certifications -->
+    <section id="fdps" class="section-block">
+      <div class="card">
+        <div class="section-header">
+          <h2 class="section-title">
+            FDPs, Workshops &amp; Certifications
+            <span class="section-count" id="fdp-count">0</span>
+          </h2>
+          <div class="toolbar">
+            <input type="search" id="fdp-search" class="search-input" placeholder="Filter programmes or organizer..." aria-label="Search FDPs" />
+            <div class="filter-tabs" id="fdp-year-tabs" role="group" aria-label="Filter FDPs by year"></div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Programme / Certification</th>
+                <th>Organizing Institution</th>
+                <th>Duration</th>
+                <th>Year</th>
+              </tr>
+            </thead>
+            <tbody id="fdp-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Memberships & Technical Skills -->
+    <section id="qualifications" class="section-block">
+      <div class="grid-2">
+        <div class="card">
+          <div class="section-header">
+            <h2 class="section-title">Educational Qualifications</h2>
+          </div>
+          <div class="timeline" id="education-timeline"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-header">
+            <h2 class="section-title">Professional Memberships &amp; Technical Skills</h2>
+          </div>
+          <div id="skills-memberships"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Populated Sections from .docx (Research Interests, Projects, Books, Awards, Consultancy, Contributions) -->
+    <section id="additional-sections" class="section-block" style="display:none;"></section>
+  </main>
+
+  <footer id="page-footer"></footer>
+
+  <!-- Citation Modal -->
+  <div class="modal-backdrop" id="citation-modal" role="dialog" aria-modal="true" aria-labelledby="citation-modal-title">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="citation-modal-title">Cite Publication</h3>
+        <button type="button" class="btn btn-outline btn-sm" id="close-modal">Close</button>
+      </div>
+      <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:6px;">IEEE Reference</p>
+      <div class="citation-box" id="cite-ieee"></div>
+      <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:6px;">BibTeX</p>
+      <div class="citation-box" id="cite-bibtex"></div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;">
+        <button type="button" class="btn btn-outline btn-sm" id="copy-ieee-btn">Copy IEEE</button>
+        <button type="button" class="btn btn-primary btn-sm" id="copy-bibtex-btn">Copy BibTeX</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="profile.js"></script>
+</body>
+</html>
